@@ -146,4 +146,8 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/pranav-39/DSA/tree/master/0207-course-schedule) |
+## Math
+|  |
+| ------- |
+| [1344-angle-between-hands-of-a-clock](https://github.com/pranav-39/DSA/tree/master/1344-angle-between-hands-of-a-clock) |
 <!---LeetCode Topics End-->
