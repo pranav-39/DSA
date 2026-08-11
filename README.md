@@ -10,6 +10,7 @@
 | [0042-trapping-rain-water](https://github.com/pranav-39/DSA/tree/master/0042-trapping-rain-water) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/pranav-39/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0200-number-of-islands](https://github.com/pranav-39/DSA/tree/master/0200-number-of-islands) |
+| [3413-maximum-coins-from-k-consecutive-bags](https://github.com/pranav-39/DSA/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
 ## Hash Table
 |  |
 | ------- |
@@ -27,6 +28,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/pranav-39/DSA/tree/master/0011-container-with-most-water) |
 | [0767-reorganize-string](https://github.com/pranav-39/DSA/tree/master/0767-reorganize-string) |
+| [3413-maximum-coins-from-k-consecutive-bags](https://github.com/pranav-39/DSA/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -67,6 +69,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/pranav-39/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [3413-maximum-coins-from-k-consecutive-bags](https://github.com/pranav-39/DSA/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
 ## Manacher
 |  |
 | ------- |
@@ -75,6 +78,7 @@
 |  |
 | ------- |
 | [0767-reorganize-string](https://github.com/pranav-39/DSA/tree/master/0767-reorganize-string) |
+| [3413-maximum-coins-from-k-consecutive-bags](https://github.com/pranav-39/DSA/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -83,4 +87,12 @@
 |  |
 | ------- |
 | [0767-reorganize-string](https://github.com/pranav-39/DSA/tree/master/0767-reorganize-string) |
+## Binary Search
+|  |
+| ------- |
+| [3413-maximum-coins-from-k-consecutive-bags](https://github.com/pranav-39/DSA/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
+## Prefix Sum
+|  |
+| ------- |
+| [3413-maximum-coins-from-k-consecutive-bags](https://github.com/pranav-39/DSA/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
 <!---LeetCode Topics End-->
