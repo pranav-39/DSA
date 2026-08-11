@@ -17,6 +17,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/pranav-39/DSA/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/pranav-39/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0146-lru-cache](https://github.com/pranav-39/DSA/tree/master/0146-lru-cache) |
 | [0767-reorganize-string](https://github.com/pranav-39/DSA/tree/master/0767-reorganize-string) |
 ## Two Pointers
 |  |
@@ -105,4 +106,16 @@
 |  |
 | ------- |
 | [3479-fruits-into-baskets-iii](https://github.com/pranav-39/DSA/tree/master/3479-fruits-into-baskets-iii) |
+## Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/pranav-39/DSA/tree/master/0146-lru-cache) |
+## Design
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/pranav-39/DSA/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/pranav-39/DSA/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
