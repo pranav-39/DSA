@@ -10,6 +10,7 @@
 | [0042-trapping-rain-water](https://github.com/pranav-39/DSA/tree/master/0042-trapping-rain-water) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/pranav-39/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0200-number-of-islands](https://github.com/pranav-39/DSA/tree/master/0200-number-of-islands) |
+| [0875-koko-eating-bananas](https://github.com/pranav-39/DSA/tree/master/0875-koko-eating-bananas) |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/pranav-39/DSA/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
 | [3479-fruits-into-baskets-iii](https://github.com/pranav-39/DSA/tree/master/3479-fruits-into-baskets-iii) |
 ## Hash Table
@@ -92,6 +93,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0875-koko-eating-bananas](https://github.com/pranav-39/DSA/tree/master/0875-koko-eating-bananas) |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/pranav-39/DSA/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
 | [3479-fruits-into-baskets-iii](https://github.com/pranav-39/DSA/tree/master/3479-fruits-into-baskets-iii) |
 ## Prefix Sum
