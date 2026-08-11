@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/pranav-39/DSA/tree/master/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/pranav-39/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/pranav-39/DSA/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/pranav-39/DSA/tree/master/0042-trapping-rain-water) |
 | [0056-merge-intervals](https://github.com/pranav-39/DSA/tree/master/0056-merge-intervals) |
@@ -95,6 +96,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/pranav-39/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0875-koko-eating-bananas](https://github.com/pranav-39/DSA/tree/master/0875-koko-eating-bananas) |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/pranav-39/DSA/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
 | [3479-fruits-into-baskets-iii](https://github.com/pranav-39/DSA/tree/master/3479-fruits-into-baskets-iii) |
@@ -126,4 +128,8 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/pranav-39/DSA/tree/master/0056-merge-intervals) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/pranav-39/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
