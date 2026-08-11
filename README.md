@@ -38,10 +38,12 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/pranav-39/DSA/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/pranav-39/DSA/tree/master/0207-course-schedule) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/pranav-39/DSA/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/pranav-39/DSA/tree/master/0207-course-schedule) |
 ## Union-Find
 |  |
 | ------- |
@@ -132,4 +134,16 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/pranav-39/DSA/tree/master/0004-median-of-two-sorted-arrays) |
+## Graph Theory
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/pranav-39/DSA/tree/master/0207-course-schedule) |
+## Topological Sort
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/pranav-39/DSA/tree/master/0207-course-schedule) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/pranav-39/DSA/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
