@@ -10,6 +10,7 @@
 | [0011-container-with-most-water](https://github.com/pranav-39/DSA/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/pranav-39/DSA/tree/master/0042-trapping-rain-water) |
 | [0056-merge-intervals](https://github.com/pranav-39/DSA/tree/master/0056-merge-intervals) |
+| [0084-largest-rectangle-in-histogram](https://github.com/pranav-39/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/pranav-39/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0200-number-of-islands](https://github.com/pranav-39/DSA/tree/master/0200-number-of-islands) |
 | [0875-koko-eating-bananas](https://github.com/pranav-39/DSA/tree/master/0875-koko-eating-bananas) |
@@ -62,10 +63,12 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/pranav-39/DSA/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/pranav-39/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/pranav-39/DSA/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/pranav-39/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 ## String
 |  |
 | ------- |
@@ -150,4 +153,8 @@
 |  |
 | ------- |
 | [1344-angle-between-hands-of-a-clock](https://github.com/pranav-39/DSA/tree/master/1344-angle-between-hands-of-a-clock) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/pranav-39/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
