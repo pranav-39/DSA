@@ -15,6 +15,7 @@
 | [0084-largest-rectangle-in-histogram](https://github.com/pranav-39/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/pranav-39/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0200-number-of-islands](https://github.com/pranav-39/DSA/tree/master/0200-number-of-islands) |
+| [0287-find-the-duplicate-number](https://github.com/pranav-39/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0875-koko-eating-bananas](https://github.com/pranav-39/DSA/tree/master/0875-koko-eating-bananas) |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/pranav-39/DSA/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
 | [3479-fruits-into-baskets-iii](https://github.com/pranav-39/DSA/tree/master/3479-fruits-into-baskets-iii) |
@@ -33,6 +34,7 @@
 | [0005-longest-palindromic-substring](https://github.com/pranav-39/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/pranav-39/DSA/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/pranav-39/DSA/tree/master/0042-trapping-rain-water) |
+| [0287-find-the-duplicate-number](https://github.com/pranav-39/DSA/tree/master/0287-find-the-duplicate-number) |
 ## Greedy
 |  |
 | ------- |
@@ -111,6 +113,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/pranav-39/DSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0287-find-the-duplicate-number](https://github.com/pranav-39/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0875-koko-eating-bananas](https://github.com/pranav-39/DSA/tree/master/0875-koko-eating-bananas) |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/pranav-39/DSA/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
 | [3479-fruits-into-baskets-iii](https://github.com/pranav-39/DSA/tree/master/3479-fruits-into-baskets-iii) |
@@ -174,4 +177,16 @@
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/pranav-39/DSA/tree/master/0127-word-ladder) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/pranav-39/DSA/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/pranav-39/DSA/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/pranav-39/DSA/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
