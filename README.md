@@ -22,6 +22,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/pranav-39/DSA/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/pranav-39/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0127-word-ladder](https://github.com/pranav-39/DSA/tree/master/0127-word-ladder) |
 | [0146-lru-cache](https://github.com/pranav-39/DSA/tree/master/0146-lru-cache) |
 | [0767-reorganize-string](https://github.com/pranav-39/DSA/tree/master/0767-reorganize-string) |
 ## Two Pointers
@@ -45,6 +46,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/pranav-39/DSA/tree/master/0127-word-ladder) |
 | [0200-number-of-islands](https://github.com/pranav-39/DSA/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/pranav-39/DSA/tree/master/0207-course-schedule) |
 ## Union-Find
@@ -78,6 +80,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/pranav-39/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/pranav-39/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0079-word-search](https://github.com/pranav-39/DSA/tree/master/0079-word-search) |
+| [0127-word-ladder](https://github.com/pranav-39/DSA/tree/master/0127-word-ladder) |
 | [0767-reorganize-string](https://github.com/pranav-39/DSA/tree/master/0767-reorganize-string) |
 ## Sliding Window
 |  |
@@ -165,4 +168,8 @@
 |  |
 | ------- |
 | [0079-word-search](https://github.com/pranav-39/DSA/tree/master/0079-word-search) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/pranav-39/DSA/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
