@@ -8,6 +8,7 @@
 | [0001-two-sum](https://github.com/pranav-39/DSA/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/pranav-39/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/pranav-39/DSA/tree/master/0011-container-with-most-water) |
+| [0041-first-missing-positive](https://github.com/pranav-39/DSA/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/pranav-39/DSA/tree/master/0042-trapping-rain-water) |
 | [0056-merge-intervals](https://github.com/pranav-39/DSA/tree/master/0056-merge-intervals) |
 | [0079-word-search](https://github.com/pranav-39/DSA/tree/master/0079-word-search) |
@@ -22,6 +23,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/pranav-39/DSA/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/pranav-39/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0041-first-missing-positive](https://github.com/pranav-39/DSA/tree/master/0041-first-missing-positive) |
 | [0127-word-ladder](https://github.com/pranav-39/DSA/tree/master/0127-word-ladder) |
 | [0146-lru-cache](https://github.com/pranav-39/DSA/tree/master/0146-lru-cache) |
 | [0767-reorganize-string](https://github.com/pranav-39/DSA/tree/master/0767-reorganize-string) |
