@@ -12,6 +12,7 @@
 | [0041-first-missing-positive](https://github.com/pranav-39/DSA/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/pranav-39/DSA/tree/master/0042-trapping-rain-water) |
 | [0056-merge-intervals](https://github.com/pranav-39/DSA/tree/master/0056-merge-intervals) |
+| [0063-unique-paths-ii](https://github.com/pranav-39/DSA/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/pranav-39/DSA/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/pranav-39/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/pranav-39/DSA/tree/master/0088-merge-sorted-array) |
@@ -66,6 +67,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/pranav-39/DSA/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/pranav-39/DSA/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/pranav-39/DSA/tree/master/0200-number-of-islands) |
 ## Dynamic Programming
@@ -73,6 +75,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/pranav-39/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/pranav-39/DSA/tree/master/0042-trapping-rain-water) |
+| [0063-unique-paths-ii](https://github.com/pranav-39/DSA/tree/master/0063-unique-paths-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/pranav-39/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Stack
 |  |
