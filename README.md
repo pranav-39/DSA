@@ -28,6 +28,7 @@
 | [0041-first-missing-positive](https://github.com/pranav-39/DSA/tree/master/0041-first-missing-positive) |
 | [0127-word-ladder](https://github.com/pranav-39/DSA/tree/master/0127-word-ladder) |
 | [0146-lru-cache](https://github.com/pranav-39/DSA/tree/master/0146-lru-cache) |
+| [0242-valid-anagram](https://github.com/pranav-39/DSA/tree/master/0242-valid-anagram) |
 | [0767-reorganize-string](https://github.com/pranav-39/DSA/tree/master/0767-reorganize-string) |
 ## Two Pointers
 |  |
@@ -87,6 +88,7 @@
 | [0005-longest-palindromic-substring](https://github.com/pranav-39/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0079-word-search](https://github.com/pranav-39/DSA/tree/master/0079-word-search) |
 | [0127-word-ladder](https://github.com/pranav-39/DSA/tree/master/0127-word-ladder) |
+| [0242-valid-anagram](https://github.com/pranav-39/DSA/tree/master/0242-valid-anagram) |
 | [0767-reorganize-string](https://github.com/pranav-39/DSA/tree/master/0767-reorganize-string) |
 ## Sliding Window
 |  |
@@ -102,6 +104,7 @@
 | ------- |
 | [0016-3sum-closest](https://github.com/pranav-39/DSA/tree/master/0016-3sum-closest) |
 | [0056-merge-intervals](https://github.com/pranav-39/DSA/tree/master/0056-merge-intervals) |
+| [0242-valid-anagram](https://github.com/pranav-39/DSA/tree/master/0242-valid-anagram) |
 | [0767-reorganize-string](https://github.com/pranav-39/DSA/tree/master/0767-reorganize-string) |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/pranav-39/DSA/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
 ## Heap (Priority Queue)
