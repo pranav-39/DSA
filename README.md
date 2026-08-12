@@ -10,6 +10,7 @@
 | [0011-container-with-most-water](https://github.com/pranav-39/DSA/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/pranav-39/DSA/tree/master/0042-trapping-rain-water) |
 | [0056-merge-intervals](https://github.com/pranav-39/DSA/tree/master/0056-merge-intervals) |
+| [0079-word-search](https://github.com/pranav-39/DSA/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/pranav-39/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/pranav-39/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0200-number-of-islands](https://github.com/pranav-39/DSA/tree/master/0200-number-of-islands) |
@@ -38,6 +39,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/pranav-39/DSA/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/pranav-39/DSA/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/pranav-39/DSA/tree/master/0207-course-schedule) |
 ## Breadth-First Search
@@ -52,6 +54,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/pranav-39/DSA/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/pranav-39/DSA/tree/master/0200-number-of-islands) |
 ## Dynamic Programming
 |  |
@@ -74,6 +77,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/pranav-39/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/pranav-39/DSA/tree/master/0005-longest-palindromic-substring) |
+| [0079-word-search](https://github.com/pranav-39/DSA/tree/master/0079-word-search) |
 | [0767-reorganize-string](https://github.com/pranav-39/DSA/tree/master/0767-reorganize-string) |
 ## Sliding Window
 |  |
@@ -157,4 +161,8 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/pranav-39/DSA/tree/master/0084-largest-rectangle-in-histogram) |
+## Backtracking
+|  |
+| ------- |
+| [0079-word-search](https://github.com/pranav-39/DSA/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
