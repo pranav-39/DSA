@@ -8,6 +8,7 @@
 | [0001-two-sum](https://github.com/pranav-39/DSA/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/pranav-39/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/pranav-39/DSA/tree/master/0011-container-with-most-water) |
+| [0016-3sum-closest](https://github.com/pranav-39/DSA/tree/master/0016-3sum-closest) |
 | [0041-first-missing-positive](https://github.com/pranav-39/DSA/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/pranav-39/DSA/tree/master/0042-trapping-rain-water) |
 | [0056-merge-intervals](https://github.com/pranav-39/DSA/tree/master/0056-merge-intervals) |
@@ -33,6 +34,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/pranav-39/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/pranav-39/DSA/tree/master/0011-container-with-most-water) |
+| [0016-3sum-closest](https://github.com/pranav-39/DSA/tree/master/0016-3sum-closest) |
 | [0042-trapping-rain-water](https://github.com/pranav-39/DSA/tree/master/0042-trapping-rain-water) |
 | [0287-find-the-duplicate-number](https://github.com/pranav-39/DSA/tree/master/0287-find-the-duplicate-number) |
 ## Greedy
@@ -98,6 +100,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/pranav-39/DSA/tree/master/0016-3sum-closest) |
 | [0056-merge-intervals](https://github.com/pranav-39/DSA/tree/master/0056-merge-intervals) |
 | [0767-reorganize-string](https://github.com/pranav-39/DSA/tree/master/0767-reorganize-string) |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/pranav-39/DSA/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
