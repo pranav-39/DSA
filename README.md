@@ -22,6 +22,7 @@
 | [0485-max-consecutive-ones](https://github.com/pranav-39/DSA/tree/master/0485-max-consecutive-ones) |
 | [0561-array-partition](https://github.com/pranav-39/DSA/tree/master/0561-array-partition) |
 | [0875-koko-eating-bananas](https://github.com/pranav-39/DSA/tree/master/0875-koko-eating-bananas) |
+| [0896-monotonic-array](https://github.com/pranav-39/DSA/tree/master/0896-monotonic-array) |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/pranav-39/DSA/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
 | [3479-fruits-into-baskets-iii](https://github.com/pranav-39/DSA/tree/master/3479-fruits-into-baskets-iii) |
 ## Hash Table
