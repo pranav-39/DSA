@@ -20,6 +20,7 @@
 | [0200-number-of-islands](https://github.com/pranav-39/DSA/tree/master/0200-number-of-islands) |
 | [0287-find-the-duplicate-number](https://github.com/pranav-39/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0485-max-consecutive-ones](https://github.com/pranav-39/DSA/tree/master/0485-max-consecutive-ones) |
+| [0561-array-partition](https://github.com/pranav-39/DSA/tree/master/0561-array-partition) |
 | [0875-koko-eating-bananas](https://github.com/pranav-39/DSA/tree/master/0875-koko-eating-bananas) |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/pranav-39/DSA/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
 | [3479-fruits-into-baskets-iii](https://github.com/pranav-39/DSA/tree/master/3479-fruits-into-baskets-iii) |
@@ -46,6 +47,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/pranav-39/DSA/tree/master/0011-container-with-most-water) |
+| [0561-array-partition](https://github.com/pranav-39/DSA/tree/master/0561-array-partition) |
 | [0767-reorganize-string](https://github.com/pranav-39/DSA/tree/master/0767-reorganize-string) |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/pranav-39/DSA/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
 ## Depth-First Search
@@ -113,6 +115,7 @@
 | [0056-merge-intervals](https://github.com/pranav-39/DSA/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/pranav-39/DSA/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/pranav-39/DSA/tree/master/0242-valid-anagram) |
+| [0561-array-partition](https://github.com/pranav-39/DSA/tree/master/0561-array-partition) |
 | [0767-reorganize-string](https://github.com/pranav-39/DSA/tree/master/0767-reorganize-string) |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/pranav-39/DSA/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
 ## Heap (Priority Queue)
@@ -203,4 +206,8 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/pranav-39/DSA/tree/master/0287-find-the-duplicate-number) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/pranav-39/DSA/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
