@@ -96,6 +96,7 @@
 | [0127-word-ladder](https://github.com/pranav-39/DSA/tree/master/0127-word-ladder) |
 | [0242-valid-anagram](https://github.com/pranav-39/DSA/tree/master/0242-valid-anagram) |
 | [0767-reorganize-string](https://github.com/pranav-39/DSA/tree/master/0767-reorganize-string) |
+| [1446-consecutive-characters](https://github.com/pranav-39/DSA/tree/master/1446-consecutive-characters) |
 ## Sliding Window
 |  |
 | ------- |
